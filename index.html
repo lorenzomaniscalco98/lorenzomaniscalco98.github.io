@@ -1,10 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lorenzo Maniscalco — Mathematician</title>
-<meta name="description" content="Lorenzo Maniscalco, PhD candidate in Mathematics at Università degli Studi di Torino. Research in geometric analysis, elliptic PDEs, spacelike hypersurfaces in Lorentzian manifolds, prescribed mean curvature.">
+<meta name="description" content="Lorenzo Maniscalco, PhD in Mathematics from Università degli Studi di Torino. Research in geometric analysis, elliptic PDEs, spacelike hypersurfaces in Lorentzian manifolds, prescribed mean curvature.">
 <meta name="author" content="Lorenzo Maniscalco">
 <meta property="og:title" content="Lorenzo Maniscalco — Mathematician">
-<meta property="og:description" content="PhD candidate at UniTO. Geometric analysis, elliptic PDEs, Lorentzian geometry.">
+<meta property="og:description" content="PhD in Mathematics, UniTO. Geometric analysis, elliptic PDEs, Lorentzian geometry.">
 <meta property="og:type" content="website">
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -57,13 +60,30 @@ section+section{border-top:1px solid var(--border)}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
 .open-text{font-size:.82rem;color:var(--muted)}.open-text strong{color:var(--text)}
 
+/* AI statement */
+#ai-statement{scroll-margin-top:5rem;margin:0 0 2rem;padding:1.8rem 0;border-block:1px solid var(--border)}
+#ai-statement h2{font-weight:500;margin-bottom:1.1rem}
+#ai-statement p{font-family:var(--serif);font-size:clamp(1.12rem,2.4vw,1.25rem);line-height:1.52;max-width:76ch}
+#ai-statement p+p{margin-top:.9em}
+@media(max-width:850px){
+  nav{padding:0 1rem}
+  .nav-links{gap:.8rem}
+  .nav-links a{font-size:.64rem}
+}
+@media(max-width:720px){
+  .nav-links li:not(:nth-child(2)):not(:last-child){display:none}
+  .wrap{padding:0 1.25rem}
+  #hero{padding-top:6rem}
+  .badge{display:inline-block}
+  .ref-m{overflow-wrap:anywhere}
+}
+
 /* PHOTO */
 .avatar-wrap{flex-shrink:0}
 #av-img{width:200px;height:240px;border-radius:8px;border:2px solid var(--amber);object-fit:cover;display:block;filter:sepia(.5) saturate(1.5) hue-rotate(-8deg) brightness(.92)}
 
 @media(max-width:620px){
-  .nav-links{display:none}
-  .hero-inner{flex-direction:column}
+  .hero-inner{flex-direction:column-reverse;gap:1.25rem}
   #av-img{width:140px;height:170px}
 }
 
@@ -113,6 +133,8 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
   .pub,.talk,.tl,.c-grid{grid-template-columns:1fr}
 }
 </style>
+</head>
+<body>
 
 <nav>
   <a href="#hero" class="nav-brand">L. Maniscalco</a>
@@ -132,32 +154,42 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 <div class="wrap">
   <div class="hero-inner">
     <div class="hero-text">
-      <div class="eyebrow">PhD Candidate · Mathematics</div>
+      <div class="eyebrow">PhD in Mathematics</div>
       <h1 class="hero-name">Lorenzo<br>Maniscalco</h1>
       <div class="badge">⬡ &nbsp;Dipartimento di Matematica · <strong>Università degli Studi di Torino</strong></div>
       <p class="hero-desc">
-        Working in <em>geometric analysis</em> and <em>elliptic PDEs</em>, with focus on
+        I work in <em>geometric analysis</em> and <em>elliptic PDEs</em>, with a focus on
         spacelike hypersurfaces in Lorentzian manifolds,
         <em>prescribed mean curvature problems</em>, and capillary boundary conditions.
-        Expected thesis defense: <em>November 2026</em>.
+        I defended my PhD thesis in <em>November 2026</em>.
       </p>
-      <div class="hero-links">
-        <a href="mailto:lorenzo.maniscalco@unito.it" class="btn btn-a">✉ Email</a>
-        <a href="https://arxiv.org/a/maniscalco_l_1.html" target="_blank" class="btn btn-o">arXiv ↗</a>
-        <a href="https://www.mathphd.unito.it/do/studenti.pl/Show?_id=866420#profilo" target="_blank" class="btn btn-o">Webpage ↗</a>
-        <a href="#" class="btn btn-o">CV PDF ↗</a>
-      </div>
-      <div class="open-box">
-        <div class="open-dot"></div>
-        <div class="open-text"><strong>Open to postdoctoral positions</strong> in geometric analysis, Europe — 2026/27</div>
-      </div>
     </div>
     <div class="avatar-wrap">
-      <img id="av-img" src="foto.jpg" alt="Lorenzo Maniscalco">
+      <img id="av-img" src="foto.jpg" onerror="this.onerror=()=>this.parentElement.hidden=true;this.src='https://lorenzomaniscalco98.github.io/foto.jpg'" alt="Lorenzo Maniscalco">
     </div>
+  </div>
+  <div class="hero-links">
+    <a href="mailto:lorenzo.maniscalco@unito.it" class="btn btn-a">✉ Email</a>
+    <a href="https://arxiv.org/a/maniscalco_l_1.html" target="_blank" class="btn btn-o">arXiv ↗</a>
+    <a href="https://www.mathphd.unito.it/do/studenti.pl/Show?_id=866420#profilo" target="_blank" class="btn btn-o">Webpage ↗</a>
+    <a href="#" class="btn btn-o">CV PDF ↗</a>
+  </div>
+  <div class="open-box">
+    <div class="open-dot"></div>
+    <div class="open-text"><strong>Open to postdoctoral positions</strong> in geometric analysis, Europe — 2026/27</div>
   </div>
 </div>
 </section>
+
+<article id="ai-statement" aria-labelledby="ai-heading">
+    <h2 class="lbl" id="ai-heading">AI Statement</h2>
+    <p>Personally, I am not at all enthusiastic about the use of generative AI in mathematical research. If I could choose freely, I would much prefer not to use it at all in developing new mathematics.</p>
+    <p>More generally, I am concerned that AI, as it is currently being developed, poses a serious threat to our democratic and cultural institutions. It also seems clear that AI is a technology with a substantial environmental impact. In my opinion, the academic community should resist its indiscriminate adoption, refuse to accept it as the standard in our research practices, and speak out about the risks it poses.</p>
+    <p>I am deeply disappointed by the widespread and, in my view, premature adoption of AI tools by leading mathematicians, some of whom have even collaborated directly with the companies developing AI models. I believe that these figures have a responsibility towards the mathematical community, particularly towards early-career researchers. Their behaviour contributes to setting the standards of our profession, thereby putting pressure on researchers without permanent positions to conduct research in ways they would otherwise choose to avoid.</p>
+    <p>In my view, mathematics is a cultural endeavour. Its ultimate purpose, like that of all cultural activities, is human development. It makes no sense to me to exclude human beings from the creative process. Reducing them to mere validators is humiliating.</p>
+    <p>If I had to choose a metaphor, I would say that mathematics is like fire. Unsolved problems are the wood that feeds its flames. The ashes left behind bear witness to the intensity of the fire.</p>
+    <p>Proofs are the ashes of mathematics. Now someone has found a way to turn wood into ashes without a flame. I don’t think we can call this progress.</p>
+  </article>
 
 <section id="research">
 <div class="wrap">
@@ -175,7 +207,23 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 <section id="publications">
 <div class="wrap">
   <div class="lbl">02 · Publications</div>
-  <h2 class="sec-h">Publications</h2>
+  <h2 class="sec-h">Publications &amp; Preprints</h2>
+  <div class="pub">
+    <div class="yr">2026</div>
+    <div>
+      <div class="pub-title">Spacelike graphs with prescribed mean curvature and capillary boundary datum</div>
+      <div class="pub-auth"><b>L. Maniscalco</b></div>
+      <a href="https://arxiv.org/abs/2611.37745" target="_blank" rel="noopener" class="arxiv">arXiv:2611.37745</a>
+    </div>
+  </div>
+  <div class="pub">
+    <div class="yr">2026</div>
+    <div>
+      <div class="pub-title">Free boundary space-like graphs with prescribed mean curvature</div>
+      <div class="pub-auth"><b>L. Maniscalco</b></div>
+      <a href="https://arxiv.org/abs/2608.00887" target="_blank" rel="noopener" class="arxiv">arXiv:2608.00887</a>
+    </div>
+  </div>
   <div class="pub">
     <div class="yr">2026</div>
     <div>
@@ -212,7 +260,7 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 <div class="wrap">
   <div class="lbl">04 · Education</div>
   <h2 class="sec-h">Education</h2>
-  <div class="tl"><div class="tl-per">2023–present</div><div><div class="tl-role">PhD in Mathematics</div><div class="tl-place">Università degli Studi di Torino</div><div class="tl-sub">Supervisors: L. Mari (UniMI) &amp; A. Iacopetti (UniTO) · Defense: Nov 2026</div></div></div>
+  <div class="tl"><div class="tl-per">2023–2026</div><div><div class="tl-role">PhD in Mathematics</div><div class="tl-place">Università degli Studi di Torino</div><div class="tl-sub">Supervisors: L. Mari (UniMI) &amp; A. Iacopetti (UniTO) · Defense: Nov 2026</div></div></div>
   <div class="tl"><div class="tl-per">2021–2023</div><div><div class="tl-role">Master in Mathematics</div><div class="tl-place">Università degli Studi di Torino</div><div class="tl-sub">Thesis: Existence and regularity for spacelike hypersurfaces with prescribed mean curvature</div></div></div>
   <div class="tl"><div class="tl-per">2019–2023</div><div><div class="tl-role">Bachelor in Mathematics</div><div class="tl-place">Università degli Studi di Torino</div><div class="tl-sub">Thesis: Il teorema della mappa di Riemann</div></div></div>
 </div>
@@ -263,3 +311,5 @@ window.addEventListener('scroll', () => {
   links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
 });
 </script>
+</body>
+</html>
