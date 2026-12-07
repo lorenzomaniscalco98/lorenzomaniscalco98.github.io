@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lorenzo Maniscalco — Math</title>
+<title>Lorenzo Maniscalco — Maths</title>
 <meta name="description" content="Lorenzo Maniscalco, PhD in Mathematics from Università degli Studi di Torino. Research in geometric analysis, elliptic PDEs, spacelike hypersurfaces in Lorentzian manifolds, prescribed mean curvature.">
 <meta name="author" content="Lorenzo Maniscalco">
 <meta property="og:title" content="Lorenzo Maniscalco — Mathematician">
@@ -72,11 +72,18 @@ section+section{border-top:1px solid var(--border)}
   .nav-links a{font-size:.64rem}
 }
 @media(max-width:720px){
-  .nav-links li:not(:first-child):not(:last-child){display:none}
+  .nav-links li:nth-child(n+3):not(:last-child){display:none}
   .wrap{padding:0 1.25rem}
   #hero{padding-top:6rem}
   .badge{display:inline-block}
   .ref-m{overflow-wrap:anywhere}
+}
+
+@media(max-width:480px){
+  nav{height:68px;flex-direction:column;justify-content:center;gap:2px;padding:0 .6rem}
+  .nav-links{width:100%;max-width:355px;justify-content:space-between;gap:.3rem;white-space:nowrap}
+  .nav-links a{font-size:clamp(.56rem,2.7vw,.64rem);letter-spacing:.06em}
+  .nav-brand{line-height:1.2}
 }
 
 /* PHOTO */
@@ -134,6 +141,7 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 <nav>
   <a href="#hero" class="nav-brand">L. Maniscalco</a>
   <ul class="nav-links">
+    <li><a href="#ai-statement">AI Statement</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#talks">Talks</a></li>
     <li><a href="#education">Education</a></li>
@@ -283,13 +291,17 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 <footer>Lorenzo Maniscalco · Università degli Studi di Torino · 2026</footer>
 
 <script>
-const secs = document.querySelectorAll('section[id]');
+const secs = document.querySelectorAll('section[id], #ai-statement');
 const links = document.querySelectorAll('.nav-links a');
-window.addEventListener('scroll', () => {
+function updateNavigation() {
   let cur = '';
-  secs.forEach(s => { if (window.scrollY >= s.offsetTop - 80) cur = s.id });
-  links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
-});
+  secs.forEach(s => { if (s.getBoundingClientRect().top <= 81) cur = s.id });
+  links.forEach(a => a.classList.toggle('active', a.hash === '#' + cur));
+}
+window.addEventListener('scroll', updateNavigation, {passive:true});
+window.addEventListener('resize', updateNavigation);
+window.addEventListener('pageshow', updateNavigation);
+updateNavigation();
 </script>
 </body>
 </html>
