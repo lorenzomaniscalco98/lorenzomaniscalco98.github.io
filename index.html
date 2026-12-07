@@ -65,13 +65,14 @@ section+section{border-top:1px solid var(--border)}
 #ai-statement h2{font-weight:500;margin-bottom:1.1rem}
 #ai-statement p{font-family:var(--serif);font-size:clamp(1.12rem,2.4vw,1.25rem);line-height:1.52;max-width:76ch}
 #ai-statement p+p{margin-top:.9em}
+#ai-statement p:last-child{font-style:italic;color:var(--amber2)}
 @media(max-width:850px){
   nav{padding:0 1rem}
   .nav-links{gap:.8rem}
   .nav-links a{font-size:.64rem}
 }
 @media(max-width:720px){
-  .nav-links li:not(:nth-child(2)):not(:last-child){display:none}
+  .nav-links li:not(:first-child):not(:last-child){display:none}
   .wrap{padding:0 1.25rem}
   #hero{padding-top:6rem}
   .badge{display:inline-block}
@@ -86,12 +87,6 @@ section+section{border-top:1px solid var(--border)}
   .hero-inner{flex-direction:column-reverse;gap:1.25rem}
   #av-img{width:140px;height:170px}
 }
-
-/* RESEARCH */
-.r-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
-.r-card{background:var(--bg2);border:1px solid var(--border);border-top:2px solid var(--amber);padding:1.3rem;border-radius:3px}
-.r-card h3{font-family:var(--serif);font-size:1rem;font-weight:400;margin-bottom:.4rem}
-.r-card p{font-size:.8rem;color:var(--muted);line-height:1.6}
 
 /* PUBLICATIONS */
 .pub{display:grid;grid-template-columns:56px 1fr;gap:1rem;padding:1.5rem 0;border-bottom:1px solid var(--border)}
@@ -139,7 +134,6 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 <nav>
   <a href="#hero" class="nav-brand">L. Maniscalco</a>
   <ul class="nav-links">
-    <li><a href="#research">Research</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#talks">Talks</a></li>
     <li><a href="#education">Education</a></li>
@@ -192,7 +186,7 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 
 <section id="publications">
 <div class="wrap">
-  <div class="lbl">02 · Publications</div>
+  <div class="lbl">01 · Publications</div>
   <h2 class="sec-h">Publications &amp; Preprints</h2>
   <div class="pub">
     <div class="yr">2026</div>
@@ -231,7 +225,7 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 
 <section id="talks">
 <div class="wrap">
-  <div class="lbl">03 · Talks</div>
+  <div class="lbl">02 · Talks</div>
   <h2 class="sec-h">Talks &amp; Seminars</h2>
   <div class="talk"><div class="t-date">Apr 27, 2026</div><div><div class="t-title">Where electrodynamics meets Lorentzian geometry: the Born–Infeld equation</div><div class="t-venue">Insalate di Matematica · Università Milano Bicocca, Milan</div><a href="https://lorenzomaniscalco98.github.io/Bicocca_short.pdf" target="_blank" class="sl-btn sl-on">📄 Slides</a></div></div>
   <div class="talk"><div class="t-date">Jan 20, 2026</div><div><div class="t-title">Born–Infeld electrodynamics and spacelike hypersurfaces with singular mean curvature</div><div class="t-venue">PDEs at Grand Paradis · Cogne, Italy</div><a href="https://lorenzomaniscalco98.github.io/cogne_short.pdf" target="_blank" class="sl-btn sl-on">📄 Slides</a></div></div>
@@ -244,7 +238,7 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 
 <section id="education">
 <div class="wrap">
-  <div class="lbl">04 · Education</div>
+  <div class="lbl">03 · Education</div>
   <h2 class="sec-h">Education</h2>
   <div class="tl"><div class="tl-per">2023–2026</div><div><div class="tl-role">PhD in Mathematics</div><div class="tl-place">Università degli Studi di Torino</div><div class="tl-sub">Supervisors: L. Mari (UniMI) &amp; A. Iacopetti (UniTO) · Defense: Nov 2026</div></div></div>
   <div class="tl"><div class="tl-per">2021–2023</div><div><div class="tl-role">Master in Mathematics</div><div class="tl-place">Università degli Studi di Torino</div><div class="tl-sub">Thesis: Existence and regularity for spacelike hypersurfaces with prescribed mean curvature</div></div></div>
@@ -254,7 +248,7 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 
 <section id="teaching">
 <div class="wrap">
-  <div class="lbl">05 · Teaching</div>
+  <div class="lbl">04 · Teaching</div>
   <h2 class="sec-h">Teaching Assistantship</h2>
   <div class="tl"><div class="tl-per">Spring 2026</div><div><div class="tl-role">Geometria 1</div><div class="tl-place">Bachelor in Mathematics · UniTO · 32h</div></div></div>
   <div class="tl"><div class="tl-per">Fall 2024</div><div><div class="tl-role">Algebra 1</div><div class="tl-place">Bachelor in Mathematics · UniTO · 50h</div></div></div>
@@ -266,7 +260,7 @@ footer{padding:1.8rem 2rem;text-align:center;font-size:.68rem;color:var(--muted)
 
 <section id="contact">
 <div class="wrap">
-  <div class="lbl">06 · Contact</div>
+  <div class="lbl">05 · Contact</div>
   <h2 class="sec-h">Contact</h2>
   <div class="c-grid">
     <div>
